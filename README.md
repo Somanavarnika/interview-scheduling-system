@@ -1,2 +1,1 @@
-# Interview-scheduling-Management
-Create a Dynamic Web project using name mainproject
+This project is an Interview Scheduling Management System designed to simplify and automate the interview scheduling process. It helps manage candidate details, interviewer information, and interview time slots in an organized manner. The system reduces manual effort, minimizes scheduling conflicts, and improves coordination between candidates and interviewers.
